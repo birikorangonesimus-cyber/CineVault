@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App icon background. Change this to recolor the icon. -->
+    <color name="ic_launcher_background">#121417</color>
+</resources>
