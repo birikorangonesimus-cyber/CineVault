@@ -1,0 +1,1 @@
+Just a simple movie player which can play movies from other people's phone. The idea was from how Xender did its transfers. If you see any errors in th code please let me know I'm a solo developer, so I did not get that many testers 
