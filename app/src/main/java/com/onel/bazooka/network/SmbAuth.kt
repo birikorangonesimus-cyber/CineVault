@@ -5,8 +5,6 @@ import android.net.Uri
 /**
  * Holds the SMB credentials for the current browsing session and injects them
  * into smb:// URLs, which is how libVLC authenticates.
- *
- * TODO: store the password in EncryptedSharedPreferences / Keystore, and stop
  * passing authed URLs through navigation routes (use a session id instead).
  */
 object SmbAuth {
